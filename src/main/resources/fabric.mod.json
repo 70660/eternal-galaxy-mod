@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "eternal-galaxy-mod",
+	"version": "${version}",
+	"name": "Eternal Galaxy Mod",
+	"description": "This is a technology mod!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/eternal-galaxy-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.eternalgalaxymod.EternalGalaxyMod"
+		],
+		"fabric-datagen": [
+			"com.eternalgalaxymod.EternalGalaxyModDataGenerator"
+		],
+		"client": [
+			"com.eternalgalaxymod.EternalGalaxyModClient"
+		]
+	},
+	"mixins": [
+		"eternal-galaxy-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

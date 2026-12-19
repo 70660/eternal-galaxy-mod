@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "eternal-galaxy-mod:item/powder/copper_powder"
+  }
+}

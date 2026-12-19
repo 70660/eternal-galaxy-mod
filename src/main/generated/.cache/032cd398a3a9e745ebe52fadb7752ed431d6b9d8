@@ -1,0 +1,4 @@
+// 1.20.1	2026-12-19T12:58:55.2409544	Eternal Galaxy Mod/Tags for minecraft:block
+84f6846642b6a5f610b0b5f59f222b91b49f7863 data\minecraft\tags\blocks\needs_stone_tool.json
+0ffe7252b3f32b329e2b3cf71766048444322d92 data\minecraft\tags\blocks\mineable\pickaxe.json
+fc84714ed6f6dd686a3c997da3f110a78c253584 data\minecraft\tags\blocks\needs_iron_tool.json

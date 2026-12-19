@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:mul",
+  "argument1": -4.0,
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": "eternal-galaxy-mod:deep_sea_rift_gate",
+    "argument2": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 8.0,
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "eternal-galaxy-mod:abyss_pit_noise",
+            "xz_scale": 0.02,
+            "y_scale": 0.0
+          }
+        },
+        "argument2": -6.4
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

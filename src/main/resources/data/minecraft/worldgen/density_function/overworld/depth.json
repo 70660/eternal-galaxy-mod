@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -2016,
+    "from_value": 16.75,
+    "to_y": 1024,
+    "to_value": -7.0
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": "minecraft:overworld/offset",
+      "argument2": "eternal-galaxy-mod:mountain_height_uplift"
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": "eternal-galaxy-mod:ocean_floor_lowering",
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": "eternal-galaxy-mod:ocean_rift_valley",
+        "argument2": "eternal-galaxy-mod:deep_sea_pit"
+      }
+    }
+  }
+}

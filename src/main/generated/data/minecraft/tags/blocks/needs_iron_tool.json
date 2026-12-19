@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "eternal-galaxy-mod:rockblock/granite/granite",
+    "eternal-galaxy-mod:rockblock/kimberlite",
+    "eternal-galaxy-mod:ore/rockore/galena_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_galena_ore",
+    "eternal-galaxy-mod:ore/rockore/sphalerite_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_sphalerite_ore",
+    "eternal-galaxy-mod:ore/rockore/smithsonite_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_smithsonite_ore",
+    "eternal-galaxy-mod:ore/rockore/zincite_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_zincite_ore",
+    "eternal-galaxy-mod:ore/rockore/cassiterite_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_cassiterite_ore",
+    "eternal-galaxy-mod:ore/rockore/stannite_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_stannite_ore",
+    "eternal-galaxy-mod:ore/rockore/nickeline_ore",
+    "eternal-galaxy-mod:ore/deepslateore/deepslate_nickeline_ore"
+  ]
+}
