@@ -15,6 +15,9 @@ public class ModModelsProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
+        //sediment
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.BOULDER_CLAY);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.LOESS);
         //rock
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SHALE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.BLACK_SHALE);
@@ -117,6 +120,11 @@ public class ModModelsProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MYLONITE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.QUARTZ_CONGLOMERATE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.POLYGENETIC_CONGLOMERATE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.BRECCIA);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.LIMESTONE_BRECCIA);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GLAUCONITIC_SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.RED_SANDSTONE);
 
         //ore
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.PYRITE_ORE);

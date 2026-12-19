@@ -39,6 +39,9 @@ public class ModItemGroups {
                         .displayName(Text.translatable("itemGroup.eternal_galaxy_natural_blocks_group"))
                         .icon(() -> new ItemStack(ModBlocks.BRASS_ORE))
                         .entries((displayContext, entries) -> {
+                            //sediment
+                            entries.add(ModBlocks.BOULDER_CLAY);
+                            entries.add(ModBlocks.LOESS);
                             //rock
                             entries.add(ModBlocks.SHALE);
                             entries.add(ModBlocks.BLACK_SHALE);
@@ -141,6 +144,11 @@ public class ModItemGroups {
                             entries.add(ModBlocks.MYLONITE);
                             entries.add(ModBlocks.QUARTZ_CONGLOMERATE);
                             entries.add(ModBlocks.POLYGENETIC_CONGLOMERATE);
+                            entries.add(ModBlocks.BRECCIA);
+                            entries.add(ModBlocks.LIMESTONE_BRECCIA);
+                            entries.add(ModBlocks.SANDSTONE);
+                            entries.add(ModBlocks.GLAUCONITIC_SANDSTONE);
+                            entries.add(ModBlocks.RED_SANDSTONE);
                             //ore
                             entries.add(ModBlocks.BRASS_ORE);
                             entries.add(ModBlocks.DEEPSLATE_BRASS_ORE);

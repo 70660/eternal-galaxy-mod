@@ -15,6 +15,10 @@ public class ModEnUsLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModItems.COPPER_POWDER, "Copper Powder");
         translationBuilder.add(ModItems.PYRITE, "Pyrite");
 
+        //sediment
+        translationBuilder.add(ModBlocks.BOULDER_CLAY, "Boulder Clay");
+        translationBuilder.add(ModBlocks.LOESS, "Loess");
+
         //rock
         translationBuilder.add(ModBlocks.SHALE, "Shale");
         translationBuilder.add(ModBlocks.BLACK_SHALE, "Black Shale");
@@ -117,6 +121,11 @@ public class ModEnUsLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.MYLONITE, "Mylonite");
         translationBuilder.add(ModBlocks.QUARTZ_CONGLOMERATE, "Quartz Conglomerate");
         translationBuilder.add(ModBlocks.POLYGENETIC_CONGLOMERATE, "Polygenetic Conglomerate");
+        translationBuilder.add(ModBlocks.BRECCIA, "Breccia");
+        translationBuilder.add(ModBlocks.LIMESTONE_BRECCIA, "Limestone Breccia");
+        translationBuilder.add(ModBlocks.SANDSTONE, "Sandstone");
+        translationBuilder.add(ModBlocks.GLAUCONITIC_SANDSTONE, "Glauconitic Sandstone");
+        translationBuilder.add(ModBlocks.RED_SANDSTONE, "Red Sandstone");
 
         //ore
         translationBuilder.add(ModBlocks.BRASS_ORE, "Brass Ore");

@@ -16,6 +16,10 @@ public class ModBlockTagsProvider extends FabricTagProvider.BlockTagProvider {
 
     @Override
     protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
+        getOrCreateTagBuilder(BlockTags.SHOVEL_MINEABLE)
+                //sediment
+                .add(ModBlocks.BOULDER_CLAY)
+                .add(ModBlocks.LOESS);
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 //rock
                 .add(ModBlocks.SHALE)
@@ -119,6 +123,11 @@ public class ModBlockTagsProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.MYLONITE)
                 .add(ModBlocks.QUARTZ_CONGLOMERATE)
                 .add(ModBlocks.POLYGENETIC_CONGLOMERATE)
+                .add(ModBlocks.BRECCIA)
+                .add(ModBlocks.LIMESTONE_BRECCIA)
+                .add(ModBlocks.SANDSTONE)
+                .add(ModBlocks.GLAUCONITIC_SANDSTONE)
+                .add(ModBlocks.RED_SANDSTONE)
 
                 //ore
                 .add(ModBlocks.PYRITE_ORE)

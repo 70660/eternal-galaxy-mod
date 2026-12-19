@@ -15,6 +15,10 @@ public class ModZhCnLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModItems.COPPER_POWDER, "铜粉");
         translationBuilder.add(ModItems.PYRITE, "黄铁矿石");
 
+        //sediment
+        translationBuilder.add(ModBlocks.BOULDER_CLAY,"冰碛泥砾");
+        translationBuilder.add(ModBlocks.LOESS,"黄土");
+
         //rock
         translationBuilder.add(ModBlocks.SHALE,"页岩");
         translationBuilder.add(ModBlocks.BLACK_SHALE,"黑色页岩");
@@ -117,6 +121,11 @@ public class ModZhCnLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.MYLONITE,"糜棱岩");
         translationBuilder.add(ModBlocks.QUARTZ_CONGLOMERATE,"石英砾岩");
         translationBuilder.add(ModBlocks.POLYGENETIC_CONGLOMERATE,"复成砾岩");
+        translationBuilder.add(ModBlocks.BRECCIA,"角砾岩");
+        translationBuilder.add(ModBlocks.LIMESTONE_BRECCIA,"石灰角砾岩");
+        translationBuilder.add(ModBlocks.SANDSTONE,"砂岩");
+        translationBuilder.add(ModBlocks.GLAUCONITIC_SANDSTONE,"绿砂岩");
+        translationBuilder.add(ModBlocks.RED_SANDSTONE,"红砂岩");
 
         //ore
         translationBuilder.add(ModBlocks.BRASS_ORE, "黄铜矿");

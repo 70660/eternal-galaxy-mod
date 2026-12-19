@@ -227,6 +227,19 @@ public class ModBlocks {
             .requiresTool()
             .strength(3.0F, 3.0F)));
 
+    //sediment
+    public static final Block BOULDER_CLAY = register("sedimentblock/boulder_clay", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .strength(1.5F, 6.0F)
+            .sounds(BlockSoundGroup.GRAVEL)));
+
+    public static final Block LOESS = register("sedimentblock/loess", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .strength(1.5F, 6.0F)
+            .sounds(BlockSoundGroup.SAND)));
+
     //ROCK
 
     public static final Block SHALE = register("rockblock/shale", new Block(AbstractBlock.Settings.create()
@@ -823,6 +836,36 @@ public class ModBlocks {
             .strength(1.5F, 6.0F)));
 
     public static final Block POLYGENETIC_CONGLOMERATE = register("rockblock/conglomerate/polygenetic_conglomerate",new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block BRECCIA = register("rockblock/breccia/breccia",new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block LIMESTONE_BRECCIA = register("rockblock/breccia/limestone_breccia",new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block SANDSTONE = register("rockblock/sandstone/sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block GLAUCONITIC_SANDSTONE = register("rockblock/sandstone/glauconitic_sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block RED_SANDSTONE = register("rockblock/sandstone/red_sandstone", new Block(AbstractBlock.Settings.create()
             .mapColor(MapColor.STONE_GRAY)
             .instrument(Instrument.BASEDRUM)
             .requiresTool()
