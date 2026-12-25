@@ -158,6 +158,8 @@ public class ModItemGroups {
                             entries.add(ModBlocks.GREY_MARBLE);
                             entries.add(ModBlocks.OLIVINE_MARBLE);
                             entries.add(ModBlocks.METAQUARTZITE);
+                            entries.add(ModBlocks.PINK_ORTHOQUARTZITE);
+                            entries.add(ModBlocks.GREY_ORTHOQUARTZITE);
                             entries.add(ModBlocks.MYLONITE);
                             entries.add(ModBlocks.QUARTZ_CONGLOMERATE);
                             entries.add(ModBlocks.POLYGENETIC_CONGLOMERATE);
@@ -166,6 +168,18 @@ public class ModItemGroups {
                             entries.add(ModBlocks.SANDSTONE);
                             entries.add(ModBlocks.GLAUCONITIC_SANDSTONE);
                             entries.add(ModBlocks.RED_SANDSTONE);
+                            entries.add(ModBlocks.MILLET_SEED_SANDSTONE);
+                            entries.add(ModBlocks.MICACEOUS_SANDSTONE);
+                            entries.add(ModBlocks.LIMONITIC_SANDSTONE);
+                            entries.add(ModBlocks.GREYWACKE);
+                            entries.add(ModBlocks.ARKOSE);
+                            entries.add(ModBlocks.QUARTZ_GRITSTONE);
+                            entries.add(ModBlocks.FELDSPATHIC_GRITSTONE);
+                            entries.add(ModBlocks.SILTSTONE);
+                            entries.add(ModBlocks.MUDSTONE);
+                            entries.add(ModBlocks.CALCAREOUS_MUDSTONE);
+                            entries.add(ModBlocks.RED_MARL);
+                            entries.add(ModBlocks.GREEN_MARL);
                             //ore
                             entries.add(ModBlocks.BRASS_ORE);
                             entries.add(ModBlocks.DEEPSLATE_BRASS_ORE);

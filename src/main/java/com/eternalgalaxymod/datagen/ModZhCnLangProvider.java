@@ -135,6 +135,8 @@ public class ModZhCnLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.GREY_MARBLE,"灰色大理岩");
         translationBuilder.add(ModBlocks.OLIVINE_MARBLE,"橄榄石大理岩");
         translationBuilder.add(ModBlocks.METAQUARTZITE,"变质石英岩");
+        translationBuilder.add(ModBlocks.PINK_ORTHOQUARTZITE,"粉红正石英岩");
+        translationBuilder.add(ModBlocks.GREY_ORTHOQUARTZITE,"灰色正石英岩");
         translationBuilder.add(ModBlocks.MYLONITE,"糜棱岩");
         translationBuilder.add(ModBlocks.QUARTZ_CONGLOMERATE,"石英砾岩");
         translationBuilder.add(ModBlocks.POLYGENETIC_CONGLOMERATE,"复成砾岩");
@@ -143,6 +145,18 @@ public class ModZhCnLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SANDSTONE,"砂岩");
         translationBuilder.add(ModBlocks.GLAUCONITIC_SANDSTONE,"绿砂岩");
         translationBuilder.add(ModBlocks.RED_SANDSTONE,"红砂岩");
+        translationBuilder.add(ModBlocks.MILLET_SEED_SANDSTONE,"粟粒状砂岩");
+        translationBuilder.add(ModBlocks.MICACEOUS_SANDSTONE,"云母砂岩");
+        translationBuilder.add(ModBlocks.LIMONITIC_SANDSTONE,"褐铁矿砂岩");
+        translationBuilder.add(ModBlocks.GREYWACKE,"杂砂岩");
+        translationBuilder.add(ModBlocks.ARKOSE,"长石砂岩");
+        translationBuilder.add(ModBlocks.QUARTZ_GRITSTONE,"石英粗砂岩");
+        translationBuilder.add(ModBlocks.FELDSPATHIC_GRITSTONE,"长石粗砂岩");
+        translationBuilder.add(ModBlocks.SILTSTONE,"粉砂岩");
+        translationBuilder.add(ModBlocks.MUDSTONE,"泥岩");
+        translationBuilder.add(ModBlocks.CALCAREOUS_MUDSTONE,"钙质泥岩");
+        translationBuilder.add(ModBlocks.RED_MARL,"红色泥质岩");
+        translationBuilder.add(ModBlocks.GREEN_MARL,"绿色泥质岩");
 
         //ore
         translationBuilder.add(ModBlocks.BRASS_ORE, "黄铜矿");

@@ -134,6 +134,8 @@ public class ModModelsProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GREY_MARBLE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.OLIVINE_MARBLE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.METAQUARTZITE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.PINK_ORTHOQUARTZITE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GREY_ORTHOQUARTZITE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MYLONITE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.QUARTZ_CONGLOMERATE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.POLYGENETIC_CONGLOMERATE);
@@ -142,6 +144,18 @@ public class ModModelsProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SANDSTONE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GLAUCONITIC_SANDSTONE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.RED_SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MILLET_SEED_SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MICACEOUS_SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.LIMONITIC_SANDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GREYWACKE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ARKOSE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.QUARTZ_GRITSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.FELDSPATHIC_GRITSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.SILTSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.MUDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CALCAREOUS_MUDSTONE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.RED_MARL);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.GREEN_MARL);
 
         //ore
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.PYRITE_ORE);

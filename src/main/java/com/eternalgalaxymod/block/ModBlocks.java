@@ -840,6 +840,18 @@ public class ModBlocks {
             .requiresTool()
             .strength(1.5F, 6.0F)));
 
+    public static final Block PINK_ORTHOQUARTZITE = register("rockblock/orthoquartzite/pink_orthoquartzite",new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block GREY_ORTHOQUARTZITE = register("rockblock/orthoquartzite/grey_orthoquartzite",new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
     public static final Block MYLONITE = register("rockblock/mylonite",new Block(AbstractBlock.Settings.create()
             .mapColor(MapColor.STONE_GRAY)
             .instrument(Instrument.BASEDRUM)
@@ -883,6 +895,78 @@ public class ModBlocks {
             .strength(1.5F, 6.0F)));
 
     public static final Block RED_SANDSTONE = register("rockblock/sandstone/red_sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block MILLET_SEED_SANDSTONE = register("rockblock/sandstone/millet_seed_sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block MICACEOUS_SANDSTONE = register("rockblock/sandstone/micaceous_sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block LIMONITIC_SANDSTONE = register("rockblock/sandstone/limonitic_sandstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block GREYWACKE = register("rockblock/sandstone/greywacke", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block ARKOSE = register("rockblock/sandstone/arkose", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block QUARTZ_GRITSTONE = register("rockblock/gritstone/quartz_gritstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block FELDSPATHIC_GRITSTONE = register("rockblock/gritstone/feldspathic_gritstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block SILTSTONE = register("rockblock/siltstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block MUDSTONE = register("rockblock/mudstone/mudstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block CALCAREOUS_MUDSTONE = register("rockblock/mudstone/calcareous_mudstone", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block RED_MARL = register("rockblock/marl/red_marl", new Block(AbstractBlock.Settings.create()
+            .mapColor(MapColor.STONE_GRAY)
+            .instrument(Instrument.BASEDRUM)
+            .requiresTool()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block GREEN_MARL = register("rockblock/marl/green_marl", new Block(AbstractBlock.Settings.create()
             .mapColor(MapColor.STONE_GRAY)
             .instrument(Instrument.BASEDRUM)
             .requiresTool()

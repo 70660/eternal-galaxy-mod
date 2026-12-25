@@ -135,6 +135,8 @@ public class ModEnUsLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.GREY_MARBLE, "Grey Marble");
         translationBuilder.add(ModBlocks.OLIVINE_MARBLE, "Olivine Marble");
         translationBuilder.add(ModBlocks.METAQUARTZITE, "Metaquartzite");
+        translationBuilder.add(ModBlocks.PINK_ORTHOQUARTZITE, "Pink Orthoquartzite");
+        translationBuilder.add(ModBlocks.GREY_ORTHOQUARTZITE, "Grey Orthoquartzite");
         translationBuilder.add(ModBlocks.MYLONITE, "Mylonite");
         translationBuilder.add(ModBlocks.QUARTZ_CONGLOMERATE, "Quartz Conglomerate");
         translationBuilder.add(ModBlocks.POLYGENETIC_CONGLOMERATE, "Polygenetic Conglomerate");
@@ -143,6 +145,18 @@ public class ModEnUsLangProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SANDSTONE, "Sandstone");
         translationBuilder.add(ModBlocks.GLAUCONITIC_SANDSTONE, "Glauconitic Sandstone");
         translationBuilder.add(ModBlocks.RED_SANDSTONE, "Red Sandstone");
+        translationBuilder.add(ModBlocks.MILLET_SEED_SANDSTONE, "Millet-Seed Sandstone");
+        translationBuilder.add(ModBlocks.MICACEOUS_SANDSTONE, "Micaceous Sandstone");
+        translationBuilder.add(ModBlocks.LIMONITIC_SANDSTONE, "Limonitic Sandstone");
+        translationBuilder.add(ModBlocks.GREYWACKE, "Greywacke");
+        translationBuilder.add(ModBlocks.ARKOSE, "Arkose");
+        translationBuilder.add(ModBlocks.QUARTZ_GRITSTONE, "Quartz Gritstone");
+        translationBuilder.add(ModBlocks.FELDSPATHIC_GRITSTONE, "Feldspathic Gritstone");
+        translationBuilder.add(ModBlocks.SILTSTONE, "Siltstone");
+        translationBuilder.add(ModBlocks.MUDSTONE, "Mudstone");
+        translationBuilder.add(ModBlocks.CALCAREOUS_MUDSTONE, "Calcareous Mudstone");
+        translationBuilder.add(ModBlocks.RED_MARL, "Red Marl");
+        translationBuilder.add(ModBlocks.GREEN_MARL, "Green Marl");
 
         //ore
         translationBuilder.add(ModBlocks.BRASS_ORE, "Brass Ore");
