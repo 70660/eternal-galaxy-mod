@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "eternal-galaxy-mod:rockblock/granite/granite",
-    "eternal-galaxy-mod:rockblock/kimberlite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/granite",
+    "eternal-galaxy-mod:rockblock/igneous/kimberlite",
     "eternal-galaxy-mod:ore/rockore/galena_ore",
     "eternal-galaxy-mod:ore/deepslateore/deepslate_galena_ore",
     "eternal-galaxy-mod:ore/rockore/sphalerite_ore",

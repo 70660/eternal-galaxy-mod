@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "eternal-galaxy-mod:block/rockblock/sandstone/greywacke"
-  }
-}

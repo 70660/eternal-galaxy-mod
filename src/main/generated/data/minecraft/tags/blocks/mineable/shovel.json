@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     "eternal-galaxy-mod:sedimentblock/boulder_clay",
-    "eternal-galaxy-mod:sedimentblock/loess"
+    "eternal-galaxy-mod:sedimentblock/loess",
+    "eternal-galaxy-mod:sedimentblock/peat",
+    "eternal-galaxy-mod:sedimentblock/laterite",
+    "eternal-galaxy-mod:sedimentblock/kaolin",
+    "eternal-galaxy-mod:sedimentblock/bentonite"
   ]
 }
