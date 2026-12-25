@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "eternal-galaxy-mod:rockblock/sedimentary/chert",
+    "eternal-galaxy-mod:rockblock/sedimentary/orthoquartzite/pink_orthoquartzite",
+    "eternal-galaxy-mod:rockblock/sedimentary/orthoquartzite/grey_orthoquartzite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/pink_granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/white_granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/porphyritic_granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/graphic_granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/hornblende_granite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/white_microgranite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/pink_microgranite",
+    "eternal-galaxy-mod:rockblock/igneous/granite/porphyritic_microgranite",
+    "eternal-galaxy-mod:rockblock/igneous/diorite/pink_granodiorite",
+    "eternal-galaxy-mod:rockblock/igneous/diorite/white_granodiorite",
+    "eternal-galaxy-mod:rockblock/igneous/peridotite/dunite",
+    "eternal-galaxy-mod:rockblock/igneous/peridotite/garnet_peridotite",
+    "eternal-galaxy-mod:rockblock/igneous/obsidian/obsidian",
+    "eternal-galaxy-mod:rockblock/igneous/obsidian/snowflake_obsidian",
+    "eternal-galaxy-mod:rockblock/igneous/charnockite",
+    "eternal-galaxy-mod:rockblock/metamorphic/eclogite",
+    "eternal-galaxy-mod:rockblock/metamorphic/metaquartzite"
+  ]
+}

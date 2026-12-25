@@ -1,10 +1,10 @@
-// 1.20.1	2026-12-25T21:59:50.6879322	Eternal Galaxy Mod/Model Definitions
+// 1.20.1	2026-12-25T22:35:12.0590755	Eternal Galaxy Mod/Model Definitions
 1b3fc1210d29a01ea15a8f2df5446fcf3f2179f5 assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\hornfels\hornfels.json
 b3de151008b3005344141dda3bfb7f82bb9e551d assets\eternal-galaxy-mod\models\block\rockblock\igneous\xenolith.json
 ce815d3b5909f01c1faf6634379750bd4611f26c assets\eternal-galaxy-mod\models\item\ore\rockore\pyrite_ore.json
 2716dfa263b02126c659443b4009a251af5ebcfd assets\eternal-galaxy-mod\blockstates\rockblock\igneous\xenolith.json
-c6d3e9a9815cf7918d0a0b636da59e53df0ab4bd assets\eternal-galaxy-mod\blockstates\ore\rockore\cassiterite_ore.json
 f5a2f72ced2c0896ee823864827695254e3602cc assets\eternal-galaxy-mod\blockstates\rockblock\igneous\pahoehoe_lava.json
+c6d3e9a9815cf7918d0a0b636da59e53df0ab4bd assets\eternal-galaxy-mod\blockstates\ore\rockore\cassiterite_ore.json
 7a128de79dbbf0a81dddfa24a94d187d921cfcc4 assets\eternal-galaxy-mod\models\item\rockblock\igneous\trachyte\porphyritic_trachyte.json
 1aa6b1832d27e3db37bf474f9a6e0e14682ed9e1 assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\potash_rock.json
 58ad6aee4c95f3d47e1581cc9f91bb7173ce3981 assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\limestone\red_chalk.json
@@ -40,16 +40,16 @@ d606e2c7ab4d8ef678bfef121567ed92038d59df assets\eternal-galaxy-mod\models\block\
 e8d7d6d27d53e98096073764f998221398eeb0a5 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\anorthosite.json
 8778eae32eeca84fa45b83119f3e70e0200bec52 assets\eternal-galaxy-mod\models\block\rockblock\metamorphic\schist\muscovite_schist.json
 2f92a6d2960f367087be6a60eb1b3f2685d551b7 assets\eternal-galaxy-mod\blockstates\ore\rockore\galena_ore.json
-c5527db31de29f622694939e553e440850d44f43 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\dolostone.json
 786b01e9c0b7481fd45cd9984d93d0830362063d assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\hornfels\garnet_hornfels.json
+c5527db31de29f622694939e553e440850d44f43 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\dolostone.json
 12f1f789f4e85528826991f41e306bbcddad6228 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\andesite\porphyritic_andesite.json
 b32b58792b463f12ef2a817eeefb53f27b16af8f assets\eternal-galaxy-mod\blockstates\rockblock\igneous\adamellite.json
 783d4ec86f8e0982875869783ed1abc0a68f27e5 assets\eternal-galaxy-mod\models\block\rockblock\igneous\phonolite.json
 8b3ebafb017354bc12f4ac76f7e848001c2bcd7b assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\marble\grey_marble.json
 a864a97f70aa22e8609e2f130d49a62562c80b35 assets\eternal-galaxy-mod\models\item\rockblock\metamorphic\schist\graphite_schist.json
 7ce955901689d4528916a1b0a8f62a1aabca4902 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\basalt\vesicular_basalt.json
-9ffb6ba4d432176e523df88381497ceb7dfb02e1 assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\granulite.json
 8806311949b7a3f8819db3ef6fe4bd29aff80436 assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_limonite_ore.json
+9ffb6ba4d432176e523df88381497ceb7dfb02e1 assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\granulite.json
 c2f222a6fd0059c6eb9cdcf0db9e65516ff0c644 assets\eternal-galaxy-mod\models\item\rockblock\igneous\troctolite.json
 4cfe87be98a0850bb20e242b2704d824c7073d9d assets\eternal-galaxy-mod\models\block\rockblock\metamorphic\hornfels\pyroxene_hornfels.json
 25257a8cce9007853190c4a45ccd04eda3b8d21f assets\eternal-galaxy-mod\blockstates\ore\rockore\chalcopyrite_ore.json
@@ -101,8 +101,8 @@ b1537f18267d0048840abfbe17d5f9c752d17ce5 assets\eternal-galaxy-mod\models\block\
 43b6df752ede33472d7597d3c339adc20b04eece assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\sandstone\greywacke.json
 dd71fe6cc6a038b3a8674b59bd3a4a4833db75d5 assets\eternal-galaxy-mod\blockstates\ore\rockore\annabergite_ore.json
 4468d130febb221e295882540479d020c4b690b3 assets\eternal-galaxy-mod\models\block\rockblock\sedimentary\limestone\limestone.json
-9f1bcdd732e71b4c7b5f189157a15d238d8729dd assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\orthoquartzite\pink_orthoquartzite.json
 91ca8075f795cc87076c4585aab11a36f3bab57e assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\slate\pyritic_slate.json
+9f1bcdd732e71b4c7b5f189157a15d238d8729dd assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\orthoquartzite\pink_orthoquartzite.json
 307375a08f6c34be9a44c8c43d5b49c6bf657188 assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_smithsonite_ore.json
 a5d236c14150ae14f692a47049efa7ea0a7fd469 assets\eternal-galaxy-mod\models\item\ore\rockore\siderite_ore.json
 68c7c13af81ef629a4450f6141a5e50a4be9a55b assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\schist\talc_schist.json
@@ -169,8 +169,8 @@ c4b2dd04d044cd3c5e20aba0d37365406ae69dac assets\eternal-galaxy-mod\blockstates\r
 819b219ce4cb713e4b78c4b1515df5fd4e782ccb assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_malachite_ore.json
 f24bef3327adc62c6861acc02d9f25ed137482c8 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\gabbro\leucogabbro.json
 2879b3fe22d3b85f71d135688258594aeaf72562 assets\eternal-galaxy-mod\models\block\rockblock\metamorphic\schist\folded_schist.json
-9c6cd5d58b498577c3a3d94133823cf7142f63c8 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\phonolite.json
 7bdea4fa296122a9ebaf2886ad1f09f378734939 assets\eternal-galaxy-mod\blockstates\ore\rockore\siderite_ore.json
+9c6cd5d58b498577c3a3d94133823cf7142f63c8 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\phonolite.json
 ed281b4aa9680fb542b87266149c8d3a4d414959 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\breccia\breccia.json
 5df629f7c4e18b37b701e5c6580df1aca0ad36c6 assets\eternal-galaxy-mod\models\block\rockblock\sedimentary\marl\red_marl.json
 1a5fc52cf764593653fee15d9d618a220bca0a7b assets\eternal-galaxy-mod\models\block\rockblock\igneous\granite\hornblende_granite.json
@@ -249,8 +249,8 @@ d6e90291a45b684daf5c99bd1e524fbc19cb227d assets\eternal-galaxy-mod\blockstates\r
 3925e62500b781899df5db94920ea2493c4c6b6c assets\eternal-galaxy-mod\blockstates\ore\rockore\smithsonite_ore.json
 c59402df37ea10851faf0edf8b251a61ba1f822b assets\eternal-galaxy-mod\models\block\rockblock\igneous\tuff\crystal_tuff.json
 4d3c8cce44f4c0a5a1cacc6ecee0f780578835d7 assets\eternal-galaxy-mod\models\block\ore\rockore\hematite_ore.json
-8f6d167eee4cc1bf7afb394f25b563329b3d499c assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_galena_ore.json
 a917977203fc51e19f3022df6f0c66be9bac6159 assets\eternal-galaxy-mod\models\item\rockblock\metamorphic\schist\muscovite_schist.json
+8f6d167eee4cc1bf7afb394f25b563329b3d499c assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_galena_ore.json
 f4f7a035c8167115bfab6a20c722555c93955621 assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\limestone\limestone.json
 2a241400e3020b0032151c119f640b98887c30ed assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\bauxite.json
 c9e48ffb9bdd215c2cebd83c7b586ae2eb5a9d30 assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_magnetite_ore.json
@@ -270,8 +270,8 @@ dbd602e5bf32c49e1d02be0b6e1ac69ecccd08be assets\eternal-galaxy-mod\blockstates\r
 22e3e851d85b48ac0fea1dc7dd4eb961946dc106 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\mudstone\calcareous_mudstone.json
 9e8eaec414e892b73cfe6b249db0c832af067f9c assets\eternal-galaxy-mod\blockstates\rockblock\igneous\granite\hornblende_granite.json
 233779dce8f287c7104023769e49025f72002e57 assets\eternal-galaxy-mod\blockstates\sedimentblock\laterite.json
-ab8f431290819e6dd06d827041d9d5133971d438 assets\eternal-galaxy-mod\models\item\rockblock\metamorphic\gneiss\gneiss.json
 ca2d3300e8634707c9d0221f7875f50fa7b73921 assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_chalcopyrite_ore.json
+ab8f431290819e6dd06d827041d9d5133971d438 assets\eternal-galaxy-mod\models\item\rockblock\metamorphic\gneiss\gneiss.json
 a70c2eb8c3f8742b1eb1b9e73633bf20e2415a42 assets\eternal-galaxy-mod\models\block\rockblock\igneous\peridotite\garnet_peridotite.json
 e7df4ba7ce09a16f7bd7927c3ca99b59a96cac24 assets\eternal-galaxy-mod\models\item\ore\rockore\stannite_ore.json
 f96ace93b5d1ee8b02c878a7b1fb3b230691e38a assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\travertine.json
@@ -380,8 +380,8 @@ cb589f3cbf9400297eecccfea61a5af7b6185258 assets\eternal-galaxy-mod\models\item\o
 d433431abf96d3cbf9092177e886100ca15ea308 assets\eternal-galaxy-mod\models\block\rockblock\igneous\gabbro\leucogabbro.json
 ee12d8eefb5899062ef179a7726d7057ee26eac5 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\granite\granite.json
 8e8ffebb437fe77c03ec54f9fda29b7899b44a8a assets\eternal-galaxy-mod\models\block\rockblock\metamorphic\cataclasite.json
-a46cfba55fe4c7c36f5dac0477f67a8e07e507a7 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\travertine.json
 ae2c5c533d4b1876865c3941ec25e3ddffe92425 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\sandstone\millet_seed_sandstone.json
+a46cfba55fe4c7c36f5dac0477f67a8e07e507a7 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\travertine.json
 95aca7efa3aa8e4e48cd1d038b83d29f321a1216 assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\eclogite.json
 7209ff303036e1e507bd2a54eaf3966b9de87017 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\syenite\larvikite.json
 900f99da9facf970fbbc3209c2c831e9e69a23c9 assets\eternal-galaxy-mod\models\block\rockblock\igneous\granite\pink_microgranite.json
@@ -498,8 +498,8 @@ d1a488fef2c303ad8a1a674e80578bff116af2bd assets\eternal-galaxy-mod\models\block\
 2c2e7057970988b667e9739cc5aaa211fb45356f assets\eternal-galaxy-mod\models\item\rockblock\igneous\granite\white_granite.json
 f76d63810e5693bb56ed5f07d0234239757cc179 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\coal\jet.json
 2e26494178860af4c39ce0509f1b9ddf668d4c2b assets\eternal-galaxy-mod\models\block\rockblock\sedimentary\limestone\red_chalk.json
-89c2f1aee0961466efbae5edc386adf0b8fd5964 assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_malachite_ore.json
 b106dd2bed80097ed0b9c88a81c80919e9c84189 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\pegmatite\tourmaline_pegmatite.json
+89c2f1aee0961466efbae5edc386adf0b8fd5964 assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_malachite_ore.json
 6749db3735dee79a49e957747e0c498bc4c6a409 assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\conglomerate\polygenetic_conglomerate.json
 a3d88645a10ec134b576252d16ccebff680500c8 assets\eternal-galaxy-mod\blockstates\ore\rockore\pyrite_ore.json
 c98b848a25ed78e40b76ca10d1ac455c769fc0b5 assets\eternal-galaxy-mod\models\block\rockblock\metamorphic\gneiss\granular_gneiss.json
@@ -554,8 +554,8 @@ b9f2888ab16a96c240e37e1eb9dd7d08e31a7d20 assets\eternal-galaxy-mod\blockstates\s
 5eb58989e88023ac87f8ece2b9504ebe4a03d42b assets\eternal-galaxy-mod\blockstates\rockblock\igneous\trachyte\porphyritic_trachyte.json
 d32a268ef8c1dc2fd6eab7e49be913b57d1ea937 assets\eternal-galaxy-mod\models\block\rockblock\igneous\lamprophyre.json
 7210faf612cb54ddd5e44a0d04de63c6ae72fe23 assets\eternal-galaxy-mod\models\block\ore\rockore\chalcopyrite_ore.json
-e8a65646553b626add27356aa86a0cc9b3095236 assets\eternal-galaxy-mod\blockstates\ore\rockore\sphalerite_ore.json
 0e45a92be3b0657f19b342c3df2b70b6c0a6075a assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_siderite_ore.json
+e8a65646553b626add27356aa86a0cc9b3095236 assets\eternal-galaxy-mod\blockstates\ore\rockore\sphalerite_ore.json
 629a17ce744b7f3edc46a957b8c7b0663a099b59 assets\eternal-galaxy-mod\blockstates\rockblock\metamorphic\schist\greenschist.json
 ca502f9dbede836be0302e6fe84d4b25f25a9985 assets\eternal-galaxy-mod\models\item\ore\rockore\nickeline_ore.json
 9e4e55d4dc648176a64ab333d1f677b5b2bb9262 assets\eternal-galaxy-mod\models\item\rockblock\metamorphic\slate\pyritic_slate.json
@@ -625,8 +625,8 @@ d7408b1c165d0cf5c49d890e47c94b3fce31107f assets\eternal-galaxy-mod\models\item\r
 43228e856d6461a48f373e547c9f0fd7cd068796 assets\eternal-galaxy-mod\blockstates\ore\deepslateore\deepslate_ilmenite_ore.json
 0f86eb58112a571b2b242a0497baba8a02cc5bea assets\eternal-galaxy-mod\models\item\rockblock\igneous\tonalite.json
 6b4f72939e564d29538e12f2ddfc6c4716f7f6a9 assets\eternal-galaxy-mod\models\item\ore\deepslateore\deepslate_smithsonite_ore.json
-99cfa4cb6791aaf448f2c15b93bacb44f0cf53f6 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\phosphorite.json
 40d2cc6814bd08d66bab330ab629c4b5e5b41984 assets\eternal-galaxy-mod\blockstates\rockblock\igneous\basalt\basalt.json
+99cfa4cb6791aaf448f2c15b93bacb44f0cf53f6 assets\eternal-galaxy-mod\blockstates\rockblock\sedimentary\phosphorite.json
 171ac8d958a068d8156d60e7438fae621ee07455 assets\eternal-galaxy-mod\models\item\rockblock\sedimentary\marl\red_marl.json
 c37b3a9cf6d1548935a170c793683efd299ef264 assets\eternal-galaxy-mod\models\item\rockblock\igneous\xenolith.json
 49d5589590340291ad492d799c59b8e1996db743 assets\eternal-galaxy-mod\models\item\rockblock\igneous\rhyolite\rhyolite.json

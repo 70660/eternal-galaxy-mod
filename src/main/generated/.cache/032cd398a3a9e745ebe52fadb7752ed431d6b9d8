@@ -1,5 +1,6 @@
-// 1.20.1	2026-12-25T21:59:50.6834252	Eternal Galaxy Mod/Tags for minecraft:block
+// 1.20.1	2026-12-25T22:35:12.053552	Eternal Galaxy Mod/Tags for minecraft:block
 752888d63f4ba717ff5d55869cdb3be843eefcba data\minecraft\tags\blocks\mineable\shovel.json
-148ef50f4492e24c9e0222083292904dba8c207a data\minecraft\tags\blocks\needs_stone_tool.json
+d187de124017b194c46879cb884f19dca8ef1bae data\minecraft\tags\blocks\needs_diamond_tool.json
 bfec00d9cc3d3beff874cd0aed0c32dd39b94071 data\minecraft\tags\blocks\mineable\pickaxe.json
-dfcf5a4c5b03382d46b5ac4f0e4f9c271c281127 data\minecraft\tags\blocks\needs_iron_tool.json
+b4d35918b38b7e2099b3de30ef9dc202ef6acd11 data\minecraft\tags\blocks\needs_stone_tool.json
+171fcb60e38da12d2b343e619f32bfbef5836931 data\minecraft\tags\blocks\needs_iron_tool.json
